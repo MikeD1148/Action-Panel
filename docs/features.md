@@ -1,8 +1,8 @@
 # Features
 
-Everything that Action Panel does, and the apps that do something similar. Most parts have a switch in **quick menu → Features**.
+Everything that Action Panel 27 does, and the apps that do something similar. Most parts have a switch in **quick menu → Features**.
 
-"Similar" is for comparison only. Action Panel has no connection with these apps.
+"Similar" is for comparison only. Action Panel 27 has no connection with these apps.
 
 [Dock](#dock) · [App drawer and search](#app-drawer-and-search) · [Quick menu](#quick-menu) · [Camera and microphone](#camera-and-microphone) · [Screenshots and video](#screenshots-and-video) · [Keyboard and files](#keyboard-and-files) · [Desktop widgets](#desktop-widgets) · [Notifications](#notifications) · [System](#system)
 
@@ -45,7 +45,7 @@ Open it with Win + A. Drag the buttons into your own order.
 | Colour picker | Copies a colour from the screen | PowerToys Color Picker |
 | Keep awake | The screen stays on | PowerToys Awake, Caffeine |
 | Privacy | Switches for what Windows sends and for ads | O&O ShutUp10++ |
-| Updates | Windows, drivers, apps and Action Panel itself in one list | Windows Update, UniGetUI |
+| Updates | Windows, drivers, apps and Action Panel 27 itself in one list | Windows Update, UniGetUI |
 | Accent, dark mode, accessibility | Colours, magnifier, sticky keys and more | Windows Settings |
 | Blip | Opens Blip to send files to your devices | Quick Share, AirDrop |
 
