@@ -6,7 +6,7 @@ Replaces the Windows 11 taskbar, Start menu and quick settings.
 
 **[Download](https://github.com/MikeD1148/Action-Panel-27/releases/latest/download/ActionPanel-Setup.exe)** · Windows 11, 64-bit · Free
 
-Action Panel 27 is free. If you like it, you can [donate](https://ko-fi.com/miked1148).
+Action Panel 27 is free. If you like it, you can [donate](https://ko-fi.com/miked1148/?hidefeed=true&widget=true&embed=true).
 
 ![The desktop with widgets and the dock](docs/pictures/desktop.jpg)
 
